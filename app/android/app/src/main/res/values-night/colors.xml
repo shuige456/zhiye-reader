@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launch splash stays warm paper in dark mode too (brand, no flash of white
+         other than the paper tone). Once Flutter draws, the window behind it follows
+         the app's dark background so resizes do not flash light. -->
+    <color name="normal_background">#171512</color>
+</resources>

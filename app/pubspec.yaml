@@ -1,0 +1,43 @@
+name: reader_app
+description: "Local-first reader app"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  file_picker: ^13.6.3
+  crypto: ^3.0.8
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  enough_convert: ^1.7.4
+  epubx: ^4.0.0
+  archive: ^3.6.1
+  xml: ^6.6.1
+  pdf_reader: 1.1.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.36.0
+  build_runner: ^2.17.2
+
+# Host tests use Windows' built-in SQLite; Android keeps the bundled sqlite3.
+hooks:
+  user_defines:
+    sqlite3:
+      source:
+        windows: system
+        default: sqlite3
+      name:
+        windows: winsqlite3
+        default: sqlite3
+
+flutter:
+  uses-material-design: true

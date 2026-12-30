@@ -1,0 +1,21 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Flutter / Dart generated files
+app/.dart_tool/
+app/.flutter-plugins-dependencies
+app/.pub/
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+
+# Signing material must never be committed
+*.jks
+*.keystore
+key.properties

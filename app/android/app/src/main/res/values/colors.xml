@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- T5.3 brand palette, mirrored from app/lib/theme/reader_palette.dart -->
+    <!-- Launch/splash window: always warm paper (#F6F1E8), day or night. -->
+    <color name="splash_background">#F6F1E8</color>
+    <!-- Adaptive icon background layer. -->
+    <color name="ic_launcher_background">#F6F1E8</color>
+    <!-- Window background behind the Flutter UI once it starts (day). -->
+    <color name="normal_background">#F6F1E8</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Product display name (shown under the launcher icon and in Recents). -->
+    <string name="app_name">纸页阅读</string>
+</resources>
